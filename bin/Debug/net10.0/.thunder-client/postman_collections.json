@@ -1,0 +1,170 @@
+{
+  "info": {
+    "name": "BookAPI Collection",
+    "_postman_id": "12345678-abcd-efgh-ijkl-123456789000",
+    "description": "API collection for BookAPI including Books and Authors endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Books",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5236/api/books",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "books"]
+        }
+      }
+    },
+    {
+      "name": "Get Book By ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5236/api/books/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "books", "1"]
+        }
+      }
+    },
+    {
+      "name": "Create Book",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Testbok\",\n  \"author\": \"Othman\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5236/api/books",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "books"]
+        }
+      }
+    },
+    {
+      "name": "Update Book",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Uppdaterad bok\",\n  \"author\": \"Othman\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5236/api/books/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "books", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Book",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:5236/api/books/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "books", "1"]
+        }
+      }
+    },
+    {
+      "name": "Get All Authors",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5236/api/authors",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "authors"]
+        }
+      }
+    },
+    {
+      "name": "Get Author By ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5236/api/authors/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "authors", "1"]
+        }
+      }
+    },
+    {
+      "name": "Create Author",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Othman\",\n  \"bio\": \"Testförfattare\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5236/api/authors",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "authors"]
+        }
+      }
+    },
+    {
+      "name": "Update Author",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Uppdaterad Författare\",\n  \"bio\": \"Ny bio\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5236/api/authors/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "authors", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Author",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:5236/api/authors/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5236",
+          "path": ["api", "authors", "1"]
+        }
+      }
+    }
+  ]
+}
+
+
